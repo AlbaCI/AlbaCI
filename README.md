@@ -15,7 +15,7 @@ I'm eager to collaborate on open-source projects, particularly **Euro-Office**. 
 
 ## 🌟 My Expertise:
 
-- **Technical Writing**: I work with software documentation since 2019. So far, I’ve created a variety of product and user documentation, including installation guides, release notes, business blueprints, and customer communication. I specialize in transforming scattered or non-existent documentation into structured, accessible, and comprehensive resources.
+- **Technical Writing**: I've been working in software documentation since 2019. So far, I’ve created a variety of product and user documentation, including installation guides, release notes, business blueprints, and customer communication. I specialize in transforming scattered or non-existent documentation into structured, accessible, and comprehensive resources.
 - **Collaboration & Workflow**: Skilled in version control, I ensure documentation is integrated smoothly into collaborative development workflows.
 - **Multilingualism**: As a native Spanish and Catalan speaker with proficiency in German and English, I’m comfortable working across different languages and cultures.
 
